@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>feedme</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string/>
+	<key>RCTNewArchEnabled</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+	</array>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIViewControllerBasedStatusBarAppearance</key>
+	<false/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Proxima Nova Alt Black Italic.otf</string>
+		<string>Proxima Nova Alt Black.otf</string>
+		<string>Proxima Nova Alt Bold Italic.otf</string>
+		<string>Proxima Nova Alt Bold.otf</string>
+		<string>Proxima Nova Alt Condensed Black Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Black.otf</string>
+		<string>Proxima Nova Alt Condensed Bold Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Bold.otf</string>
+		<string>Proxima Nova Alt Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Extrabold.otf</string>
+		<string>Proxima Nova Alt Condensed Light Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Light.otf</string>
+		<string>Proxima Nova Alt Condensed Regular Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Regular.otf</string>
+		<string>Proxima Nova Alt Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Semibold.otf</string>
+		<string>Proxima Nova Alt Condensed Thin Italic.otf</string>
+		<string>Proxima Nova Alt Condensed Thin.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Black Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Black.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Bold Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Bold.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Extrabold.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Light Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Light.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Regular Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Regular.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Semibold.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Thin Italic.otf</string>
+		<string>Proxima Nova Alt Extra Condensed Thin.otf</string>
+		<string>Proxima Nova Alt Extrabold Italic.otf</string>
+		<string>Proxima Nova Alt Extrabold.otf</string>
+		<string>Proxima Nova Alt Light Italic.otf</string>
+		<string>Proxima Nova Alt Light.otf</string>
+		<string>Proxima Nova Alt Regular Italic.otf</string>
+		<string>Proxima Nova Alt Regular.otf</string>
+		<string>Proxima Nova Alt Semibold Italic.otf</string>
+		<string>Proxima Nova Alt Semibold.otf</string>
+		<string>Proxima Nova Alt Thin Italic.otf</string>
+		<string>Proxima Nova Alt Thin.otf</string>
+		<string>Proxima Nova Black Italic.otf</string>
+		<string>Proxima Nova Black.otf</string>
+		<string>Proxima Nova Bold Italic.otf</string>
+		<string>Proxima Nova Bold.otf</string>
+		<string>Proxima Nova Condensed Black Italic.otf</string>
+		<string>Proxima Nova Condensed Black.otf</string>
+		<string>Proxima Nova Condensed Bold Italic.otf</string>
+		<string>Proxima Nova Condensed Bold.otf</string>
+		<string>Proxima Nova Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova Condensed Extrabold.otf</string>
+		<string>Proxima Nova Condensed Light Italic.otf</string>
+		<string>Proxima Nova Condensed Light.otf</string>
+		<string>Proxima Nova Condensed Regular Italic.otf</string>
+		<string>Proxima Nova Condensed Regular.otf</string>
+		<string>Proxima Nova Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova Condensed Semibold.otf</string>
+		<string>Proxima Nova Condensed Thin Italic.otf</string>
+		<string>Proxima Nova Condensed Thin.otf</string>
+		<string>Proxima Nova Extra Condensed Black Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Black.otf</string>
+		<string>Proxima Nova Extra Condensed Bold Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Bold.otf</string>
+		<string>Proxima Nova Extra Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Extrabold.otf</string>
+		<string>Proxima Nova Extra Condensed Light Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Light.otf</string>
+		<string>Proxima Nova Extra Condensed Regular Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Regular.otf</string>
+		<string>Proxima Nova Extra Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Semibold.otf</string>
+		<string>Proxima Nova Extra Condensed Thin Italic.otf</string>
+		<string>Proxima Nova Extra Condensed Thin.otf</string>
+		<string>Proxima Nova Extrabold Italic.otf</string>
+		<string>Proxima Nova Extrabold.otf</string>
+		<string>Proxima Nova ScOsf Black Italic.otf</string>
+		<string>Proxima Nova ScOsf Black.otf</string>
+		<string>Proxima Nova ScOsf Bold Italic.otf</string>
+		<string>Proxima Nova ScOsf Bold.otf</string>
+		<string>Proxima Nova ScOsf Condensed Black Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Black.otf</string>
+		<string>Proxima Nova ScOsf Condensed Bold Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Bold.otf</string>
+		<string>Proxima Nova ScOsf Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Extrabold.otf</string>
+		<string>Proxima Nova ScOsf Condensed Light Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Light.otf</string>
+		<string>Proxima Nova ScOsf Condensed Regular Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Regular.otf</string>
+		<string>Proxima Nova ScOsf Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Semibold.otf</string>
+		<string>Proxima Nova ScOsf Condensed Thin Italic.otf</string>
+		<string>Proxima Nova ScOsf Condensed Thin.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Black Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Black.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Bold Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Bold.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Extrabold Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Extrabold.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Light Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Light.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Regular Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Regular.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Semibold Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Semibold.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Thin Italic.otf</string>
+		<string>Proxima Nova ScOsf Extra Condensed Thin.otf</string>
+		<string>Proxima Nova ScOsf Extrabold Italic.otf</string>
+		<string>Proxima Nova ScOsf Extrabold.otf</string>
+		<string>Proxima Nova ScOsf Light Italic.otf</string>
+		<string>Proxima Nova ScOsf Light.otf</string>
+		<string>Proxima Nova ScOsf Regular Italic.otf</string>
+		<string>Proxima Nova ScOsf Regular.otf</string>
+		<string>Proxima Nova ScOsf Semibold Italic.otf</string>
+		<string>Proxima Nova ScOsf Semibold.otf</string>
+		<string>Proxima Nova ScOsf Thin Italic.otf</string>
+		<string>Proxima Nova ScOsf Thin.otf</string>
+		<string>Proxima Nova Semibold Italic.otf</string>
+		<string>Proxima Nova Semibold.otf</string>
+		<string>Proxima Nova Thin Italic.otf</string>
+		<string>Proxima Nova Thin.otf</string>
+		<string>ProximaNova-Regular.otf</string>
+		<string>Inter-VariableFont_opsz,wght.ttf</string>
+		<string>Inter_18pt-Black.ttf</string>
+		<string>Inter_18pt-Bold.ttf</string>
+		<string>Inter_18pt-ExtraLight.ttf</string>
+		<string>Inter_18pt-Light.ttf</string>
+		<string>Inter_18pt-Medium.ttf</string>
+		<string>Inter_18pt-Regular.ttf</string>
+		<string>Inter_18pt-SemiBold.ttf</string>
+		<string>Inter_18pt-Thin.ttf</string>
+		<string>Inter_24pt-Black.ttf</string>
+		<string>Inter_24pt-ExtraBold.ttf</string>
+		<string>Inter_24pt-ExtraLight.ttf</string>
+		<string>Inter_24pt-Light.ttf</string>
+		<string>Inter_24pt-Medium.ttf</string>
+		<string>Inter_24pt-Regular.ttf</string>
+		<string>Inter_24pt-SemiBold.ttf</string>
+		<string>Inter_24pt-Thin.ttf</string>
+		<string>Inter_28pt-Black.ttf</string>
+		<string>Inter_28pt-ExtraBold.ttf</string>
+		<string>Inter_28pt-ExtraLight.ttf</string>
+		<string>Inter_28pt-Light.ttf</string>
+		<string>Inter_28pt-Medium.ttf</string>
+		<string>Inter_28pt-Regular.ttf</string>
+		<string>Inter_28pt-SemiBold.ttf</string>
+		<string>Inter_28pt-Thin.ttf</string>
+		<string>Inter_28pt-ThinItalic.ttf</string>
+		<string>Poppins-Black.ttf</string>
+		<string>Poppins-BlackItalic.ttf</string>
+		<string>Poppins-Bold.ttf</string>
+		<string>Poppins-BoldItalic.ttf</string>
+		<string>Poppins-ExtraBold.ttf</string>
+		<string>Poppins-ExtraBoldItalic.ttf</string>
+		<string>Poppins-ExtraLight.ttf</string>
+		<string>Poppins-ExtraLightItalic.ttf</string>
+		<string>Poppins-Italic.ttf</string>
+		<string>Poppins-Light.ttf</string>
+		<string>Poppins-LightItalic.ttf</string>
+		<string>Poppins-Medium.ttf</string>
+		<string>Poppins-MediumItalic.ttf</string>
+		<string>Poppins-Regular.ttf</string>
+		<string>Poppins-SemiBold.ttf</string>
+		<string>Poppins-SemiBoldItalic.ttf</string>
+		<string>Poppins-Thin.ttf</string>
+		<string>Poppins-ThinItalic.ttf</string>
+	</array>
+</dict>
+</plist>
